@@ -27,7 +27,7 @@ const collageLayout: Record<string, [number, number, number, number]> = {
   "TwinPods": [8, 5, 3, 3],
   // Bloque 1 (filas 6 a 14)
   "IssA": [1, 7, 6, 5],
-  "Salud Metabólica": [1, 7, 11, 4],
+  "Sanify": [1, 7, 11, 4],
   "Motor de IA de IssA": [8, 5, 6, 3],
   "BioGuard": [8, 5, 9, 6],
   // Bloque 2 (filas 15 a 22)
@@ -47,7 +47,7 @@ const collageLayout: Record<string, [number, number, number, number]> = {
 };
 const order = Object.keys(collageLayout);
 // En tablet estas ocupan el ancho completo.
-const wide = new Set(["Activica", "EditorIA", "TwinPods", "IssA", "Salud Metabólica"]);
+const wide = new Set(["Activica", "EditorIA", "TwinPods", "IssA", "Sanify"]);
 const projects = profile.projects
   .map((p, i) => ({
     ...p,

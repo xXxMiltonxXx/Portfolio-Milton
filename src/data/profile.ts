@@ -106,9 +106,10 @@ export const profile = {
         "Facturación electrónica del SRI: facturas y notas de crédito por SOAP con firma XAdES-BES, máquina de estados para rechazos, no autorizadas y SRI caído, RIDE por correo y más de 400 funciones de prueba.",
         "Correo y calendario: Gmail API con Pub/Sub, Microsoft Graph, Zimbra IMAP/SMTP y Google Calendar con OAuth por empleado. WhatsApp por YCloud y Gupshup, voz con ElevenLabs y verificación de firmas FirmaEC.",
         "Multi-tenant y seguro: consultas aisladas por organización con RLS, módulos y políticas de modelo por organización, tope de gasto con corte automático, credenciales cifradas con AES-GCM y auditoría de solo inserción.",
+        "Observabilidad y endurecimiento: Prometheus con node_exporter, cAdvisor, redis_exporter y blackbox, dashboards en Grafana tras un gateway nginx con TLS; cerré un Redis expuesto a internet. Evals con golden set y comparador sombra contra real; política de modelos por organización (DeepSeek, OpenAI, OpenRouter, Gemini).",
         "Incidentes resueltos en producción: una tormenta de reintentos en Postgres (6,8 millones de errores en 24 h) rastreada hasta SQLSTATE 40001 en PostgREST; un servidor de correo de cliente que bloqueaba IPs extranjeras (salida SOCKS5); tokens de Instagram que vencían a los 60 días; espera en cola de 15,2 s a 0,8–2,1 s.",
       ],
-      tags: ["Python", "FastAPI", "LangGraph", "OpenAI", "Postgres", "pgvector", "Celery", "Redis", "Docker", "WhatsApp API", "Gmail API", "Microsoft Graph", "Google Calendar", "SRI", "ElevenLabs"],
+      tags: ["Python", "FastAPI", "LangGraph", "OpenAI", "Postgres", "pgvector", "Celery", "Redis", "Docker", "WhatsApp API", "Gmail API", "Microsoft Graph", "Google Calendar", "SRI", "ElevenLabs", "Prometheus", "Grafana", "Nginx"],
     },
     {
       title: "Desarrollador del proyecto Coactiva",
@@ -261,15 +262,16 @@ export const profile = {
       private: true,
     },
     {
-      name: "Salud Metabólica",
+      name: "Sanify",
       image: "/proyectos/salud-metabolica.webp",
       live: "https://saludmetabolica-salud-landing.idpriz.easypanel.host/#apps",
       summary:
-        "Mi SaaS de salud: dos apps, una para el paciente y otra para el médico, conectadas a una API en Go. El paciente registra sus comidas, glucosa y caminatas, y el médico le hace seguimiento, prioriza con un semáforo clínico y lo atiende por llamada o videollamada.",
+        "Mi SaaS de salud (antes Salud Metabólica): dos apps, una para el paciente y otra para el médico, conectadas a una API en Go. El paciente registra sus comidas, glucosa y caminatas, y el médico le hace seguimiento, prioriza con un semáforo clínico y lo atiende por llamada o videollamada.",
       highlights: [
         "IA que reconoce la comida desde una foto y calcula sus calorías, en el propio celular (SigLIP 2 / TFLite)",
         "Seguimiento de glucosa, caminatas, pasos y metas diarias",
-        "Llamadas y videollamadas entre médico y paciente con LiveKit",
+        "Videollamadas médico-paciente con LiveKit autoalojado y avisos de llamada por FCM, APNs y PushKit",
+        "Datos clínicos cifrados en el teléfono con SQLCipher y cobros de Google Play verificados con cuenta de servicio y Pub/Sub",
         "Semáforo clínico que ordena a los pacientes por prioridad",
         "API en Go con arquitectura hexagonal sobre Supabase, monorepo con Melos",
       ],
