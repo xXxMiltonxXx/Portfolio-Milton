@@ -103,7 +103,7 @@ export const profile = {
       points: [
         "Dirijo la tecnología de la empresa: arquitectura, infraestructura, equipo de desarrollo y hoja de ruta del producto.",
         "CRM con IA nativa que responde, agenda citas y cierra ventas 24/7 para salud, sector público, retail, educación y B2B.",
-        "Conexión oficial como Meta Business Partner: WhatsApp Business API, Instagram y Facebook Messenger, con plantillas aprobadas y cumplimiento de las políticas de Meta y la normativa de protección de datos.",
+        "Integración con WhatsApp Business API, Instagram y Facebook Messenger, con plantillas aprobadas y cumplimiento de las políticas de Meta y la normativa de protección de datos.",
         "Backend con FastAPI y LangGraph (migrado desde n8n): flujo conversacional RAG, colas Celery/Redis e ingesta de PDF, Office, audio y OCR.",
         "Landing y portal de clientes en React/Vite multilenguaje (ES/EN/PT) con dashboard de métricas, conversaciones y noticias.",
       ],
@@ -227,8 +227,8 @@ export const profile = {
       summary:
         "CRM con IA nativa para WhatsApp, Instagram y Facebook. Sus agentes leen el catálogo y los manuales de un negocio para responder, agendar y cobrar, mientras el panel centraliza cada lead, pago y ticket.",
       highlights: [
-        "Conexión oficial como Meta Business Partner: WhatsApp Business API, Instagram y Messenger",
-        "Plantillas aprobadas por Meta y cumplimiento de sus políticas y de la protección de datos",
+        "Integración con WhatsApp Business API, Instagram y Messenger",
+        "Plantillas aprobadas y cumplimiento de sus políticas y de la protección de datos",
         "Bandeja unificada con más canales: Telegram, TikTok, correo, Google Calendar y chat web",
         "Demo conversacional pública con OpenAI y límites de uso",
         "Portal de clientes: agente, métricas, planes y conversaciones",
@@ -246,7 +246,7 @@ export const profile = {
       image: "/proyectos/issa-crm.webp",
       live: "https://issaconnection.it.com/login",
       summary:
-        "Backend que reemplazó los flujos de n8n por un grafo conversacional con LangGraph. Recibe los mensajes por la conexión oficial de Meta (WhatsApp, Instagram y Messenger), responde con RAG sobre Postgres y ejecuta automatizaciones.",
+        "Backend que reemplazó los flujos de n8n por un grafo conversacional con LangGraph. Recibe los mensajes por la API de Meta (WhatsApp, Instagram y Messenger), responde con RAG sobre Postgres y ejecuta automatizaciones.",
       highlights: [
         "Webhooks de Meta Business con envío de plantillas aprobadas",
         "Workers Celery y Redis para mensajes entrantes, auto-etiquetado y automatizaciones",
