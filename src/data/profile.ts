@@ -30,13 +30,13 @@ export const profile = {
   name: "Milton Angamarca",
   shortName: "Milton",
   initials: "MA",
-  role: "CTO de IssA · Ingeniero de Software Full Stack & IA",
+  role: "CTO de IssA · Ingeniero de IA, forward deployed",
   location: "Manta, Ecuador",
   availability: "Abierto a proyectos y colaboraciones",
   tagline:
     "Desarrollo productos con IA de punta a punta: agentes conversacionales, CRMs inteligentes, apps móviles de salud y plataformas web, desde la idea hasta producción.",
   /** Versión corta para la portada en móvil. */
-  taglineShort: "CTO de IssA. Agentes de IA, CRMs inteligentes y apps móviles, de la idea a producción.",
+  taglineShort: "CTO de IssA. Agentes de IA conectados a los sistemas reales del cliente, hasta producción.",
   heroWords: ["agentes de IA", "CRMs inteligentes", "apps móviles", "plataformas web", "comunidad tech"],
   photo: "/milton.webp",
   photoFallback: "",
@@ -97,17 +97,18 @@ export const profile = {
 
   experience: [
     {
-      title: "CTO (Chief Technology Officer)",
+      title: "CTO e Ingeniero Líder de IA · Forward Deployed Engineering",
       org: "IssA · issaa-ai.com",
       period: "Desde marzo de 2026",
       points: [
-        "Dirijo la tecnología de la empresa: arquitectura, infraestructura, equipo de desarrollo y hoja de ruta del producto.",
-        "CRM con IA nativa que responde, agenda citas y cierra ventas 24/7 para salud, sector público, retail, educación y B2B.",
-        "Integración con WhatsApp Business API, Instagram y Facebook Messenger, con plantillas aprobadas y cumplimiento de las políticas de Meta y la normativa de protección de datos.",
-        "Backend con FastAPI y LangGraph (migrado desde n8n): flujo conversacional RAG, colas Celery/Redis e ingesta de PDF, Office, audio y OCR.",
-        "Landing y portal de clientes en React/Vite multilenguaje (ES/EN/PT) con dashboard de métricas, conversaciones y noticias.",
+        "Dirijo la arquitectura, la infraestructura y la hoja de ruta de un CRM con IA nativa y multi-tenant, y llevo yo mismo las integraciones de cada cliente desde la documentación de su API hasta producción. Principal contribuyente del backend: 2.303 de 4.082 commits desde marzo de 2026.",
+        "Agenda de una clínica: herramientas de IA que consultan médicos y horarios y reservan citas verificadas por la API de la clínica, con webhook firmado con HMAC, reconciliación cada 10 minutos, cancelación, reprogramación y traspaso a una persona.",
+        "Facturación electrónica del SRI: facturas y notas de crédito por SOAP con firma XAdES-BES, máquina de estados para rechazos, no autorizadas y SRI caído, RIDE por correo y más de 400 funciones de prueba.",
+        "Correo y calendario: Gmail API con Pub/Sub, Microsoft Graph, Zimbra IMAP/SMTP y Google Calendar con OAuth por empleado. WhatsApp por YCloud y Gupshup, voz con ElevenLabs y verificación de firmas FirmaEC.",
+        "Multi-tenant y seguro: consultas aisladas por organización con RLS, módulos y políticas de modelo por organización, tope de gasto con corte automático, credenciales cifradas con AES-GCM y auditoría de solo inserción.",
+        "Incidentes resueltos en producción: una tormenta de reintentos en Postgres (6,8 millones de errores en 24 h) rastreada hasta SQLSTATE 40001 en PostgREST; un servidor de correo de cliente que bloqueaba IPs extranjeras (salida SOCKS5); tokens de Instagram que vencían a los 60 días; espera en cola de 15,2 s a 0,8–2,1 s.",
       ],
-      tags: ["Meta", "WhatsApp API", "Instagram", "Messenger", "Python", "FastAPI", "LangGraph", "OpenAI", "React", "Next.js", "Supabase", "Celery", "Redis", "Docker"],
+      tags: ["Python", "FastAPI", "LangGraph", "OpenAI", "Postgres", "pgvector", "Celery", "Redis", "Docker", "WhatsApp API", "Gmail API", "Microsoft Graph", "Google Calendar", "SRI", "ElevenLabs"],
     },
     {
       title: "Desarrollador del proyecto Coactiva",
